@@ -1,3 +1,12 @@
+
+; =========================================================================
+; Materia: Lenguajes de Interfaz
+; Alumno: Anzures Medina Jose Fernando
+; Docente: Dr. José Luis Medina Jiménez
+; Práctica: 2. POSICION Y COLOR
+; Descripción: Configura colores y mueve el cursor con Gotoxy en Irvine32 
+; para imprimir y sobrescribir cadenas paso a paso con pausas por tecla.
+; =========================================================================
 POSICION Y COLOR 
 Include Irvine 32.inc
 

@@ -1,3 +1,12 @@
+; =========================================================================
+; Materia: Lenguajes de Interfaz
+; Alumno: Anzures Medina Jose Fernando
+; Docente: Dr. José Luis Medina Jiménez
+; Práctica: 1. DETECCION USB
+; Descripción: Detecta y muestra las letras de unidad de disco activas en 
+; consola usando GetLogicalDrives y se actualiza al presionar una tecla hasta salir con ESC.
+; =========================================================================
+
 DETECCION USB
 INCLUDE Irvine32.inc
 GetLogicalDrives PROTO STDCALL

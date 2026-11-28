@@ -1,3 +1,13 @@
+; =========================================================================
+; Materia: Lenguajes de Interfaz
+; Alumno: Anzures Medina Jose Fernando
+; Docente: Dr. José Luis Medina Jiménez
+; Práctica: 3. PROGRAMACION HIBRIDA
+; Descripción: Integra C y ensamblador MASM mediante STDCALL para que el procedimiento 
+; Sumar sume dos enteros con signo de 32 bits y devuelva el resultado a C
+; =========================================================================
+
+
 PROGRAMACION HIBRIDA
 INCLUDE Irvine32.inc
 option casemap:none
