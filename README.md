@@ -15,9 +15,9 @@ Repositorio con prácticas y ejercicios de programación en ensamblador x86 util
 
 | No. | Práctica / Descripción | Enlace al Código |
 | :---: | :--- | :---: |
-| **1** | Detecta y muestra las letras de unidad de disco activas en consola usando `GetLogicalDrives` y se actualiza al presionar una tecla hasta salir con `ESC`. | [Ver código](DETECCION%20USB.asm) |
-| **2** | Configura colores y mueve el cursor con `Gotoxy` en Irvine32 para imprimir y sobrescribir cadenas paso a paso con pausas por tecla. | [Ver código](POSICION%20Y%20COLOR.asm) |
-| **3** | Integra C y ensamblador MASM mediante `STDCALL` para que el procedimiento `Sumar` sume dos enteros con signo de 32 bits y devuelva el resultado a C. | [Ver código](PROGRAMACION%20HIBRIDA.asm) |
+| **1** | DETECCION USB. | [Ver código](DETECCION%20USB.asm) |
+| **2** | POSICION Y COLOR. | [Ver código](POSICION%20Y%20COLOR.asm) |
+| **3** | PROGRAMACION HIBRIDA. | [Ver código](PROGRAMACION%20HIBRIDA.asm) |
 
 ---
 
